@@ -1,0 +1,6 @@
+# Compiled programs
+*.exe
+src/output/
+
+# Editor settings
+.vscode/
